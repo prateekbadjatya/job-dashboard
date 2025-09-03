@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "title": "Software Engineer",
+    "company": "Infosys",
+    "location": "Maharashtra",
+    "expiryDate": "2026-04-23",
+    "jobType": "Full-time",
+    "experienceRequired": "2-4 years",
+    "salaryRange": "6-10 LPA",
+    "skills": ["Java", "Spring", "SQL"],
+    "postedDate": "2025-08-01",
+    "description": "Responsible for developing and maintaining software applications.",
+    "responsibilities": [
+      "Write clean, scalable code",
+      "Collaborate with cross-functional teams",
+      "Participate in code reviews"
+    ],
+    "benefits": ["Health Insurance", "Paid Leave", "Work From Home"],
+    "applyLink": "https://infosys.com/jobs/1",
+    "remoteOption": "Hybrid",
+    "industry": "IT"
+  },
+  {
+    "id": 2,
+    "title": "Frontend Developer",
+    "company": "TCS",
+    "location": "Haryana",
+    "expiryDate": "2026-05-10",
+    "jobType": "Full-time",
+    "experienceRequired": "1-3 years",
+    "salaryRange": "5-8 LPA",
+    "skills": ["React", "JavaScript", "CSS"],
+    "postedDate": "2025-08-05",
+    "description": "Develop user-facing features with a focus on performance and usability.",
+    "responsibilities": [
+      "Build reusable UI components",
+      "Optimize applications for speed and scalability",
+      "Collaborate with designers and backend developers"
+    ],
+    "benefits": ["Flexible Hours", "Health Insurance", "Annual Bonus"],
+    "applyLink": "https://tcs.com/jobs/2",
+    "remoteOption": "Remote",
+    "industry": "IT"
+  },
+  {
+    "id": 3,
+    "title": "Backend Developer",
+    "company": "XYZ Ltd",
+    "location": "Sikkim",
+    "expiryDate": "2025-10-15",
+    "jobType": "Contract",
+    "experienceRequired": "3-5 years",
+    "salaryRange": "7-12 LPA",
+    "skills": ["Node.js", "Express", "MongoDB"],
+    "postedDate": "2025-07-28",
+    "description": "Design and implement server-side logic and APIs.",
+    "responsibilities": [
+      "Develop RESTful APIs",
+      "Integrate with frontend services",
+      "Maintain database performance"
+    ],
+    "benefits": ["Work From Home", "Health Insurance"],
+    "applyLink": "https://xyzltd.com/jobs/3",
+    "remoteOption": "On-site",
+    "industry": "IT"
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Designer",
+    "company": "DesignCo",
+    "location": "Madhya Pradesh",
+    "expiryDate": "2025-10-05",
+    "jobType": "Full-time",
+    "experienceRequired": "2-4 years",
+    "salaryRange": "4-7 LPA",
+    "skills": ["Figma", "Adobe XD", "Sketch"],
+    "postedDate": "2025-08-10",
+    "description": "Create intuitive and visually appealing user interfaces.",
+    "responsibilities": [
+      "Design wireframes and prototypes",
+      "Collaborate with developers",
+      "Ensure consistent design language"
+    ],
+    "benefits": ["Flexible Hours", "Paid Leave"],
+    "applyLink": "https://designco.com/jobs/4",
+    "remoteOption": "Hybrid",
+    "industry": "Design"
+  },
+  {
+    "id": 5,
+    "title": "Data Analyst",
+    "company": "DataCorp",
+    "location": "Bangalore",
+    "expiryDate": "2025-09-30",
+    "jobType": "Full-time",
+    "experienceRequired": "1-3 years",
+    "salaryRange": "5-8 LPA",
+    "skills": ["SQL", "Python", "Tableau"],
+    "postedDate": "2025-08-15",
+    "description": "Analyze datasets to provide actionable insights.",
+    "responsibilities": [
+      "Prepare reports and dashboards",
+      "Interpret complex data",
+      "Collaborate with business teams"
+    ],
+    "benefits": ["Health Insurance", "Work From Home"],
+    "applyLink": "https://datacorp.com/jobs/5",
+    "remoteOption": "Remote",
+    "industry": "Analytics"
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "CloudTech",
+    "location": "Pune",
+    "expiryDate": "2026-01-15",
+    "jobType": "Full-time",
+    "experienceRequired": "3-5 years",
+    "salaryRange": "8-14 LPA",
+    "skills": ["AWS", "Docker", "Kubernetes"],
+    "postedDate": "2025-07-30",
+    "description": "Maintain CI/CD pipelines and cloud infrastructure.",
+    "responsibilities": [
+      "Automate deployments",
+      "Monitor server performance",
+      "Ensure high availability"
+    ],
+    "benefits": ["Work From Home", "Health Insurance", "Annual Bonus"],
+    "applyLink": "https://cloudtech.com/jobs/6",
+    "remoteOption": "Hybrid",
+    "industry": "IT"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Developer",
+    "company": "Appify",
+    "location": "Mumbai",
+    "expiryDate": "2025-12-31",
+    "jobType": "Full-time",
+    "experienceRequired": "2-4 years",
+    "salaryRange": "6-10 LPA",
+    "skills": ["Flutter", "Dart", "Firebase"],
+    "postedDate": "2025-08-12",
+    "description": "Develop cross-platform mobile applications.",
+    "responsibilities": [
+      "Write clean, maintainable code",
+      "Collaborate with UI/UX team",
+      "Ensure app performance and security"
+    ],
+    "benefits": ["Flexible Hours", "Health Insurance"],
+    "applyLink": "https://appify.com/jobs/7",
+    "remoteOption": "Remote",
+    "industry": "IT"
+  },
+  {
+    "id": 8,
+    "title": "QA Engineer",
+    "company": "QualityFirst",
+    "location": "Delhi",
+    "expiryDate": "2025-11-30",
+    "jobType": "Full-time",
+    "experienceRequired": "1-3 years",
+    "salaryRange": "4-7 LPA",
+    "skills": ["Selenium", "Java", "Manual Testing"],
+    "postedDate": "2025-08-08",
+    "description": "Test software applications to ensure quality standards.",
+    "responsibilities": [
+      "Perform manual and automated testing",
+      "Report and track bugs",
+      "Collaborate with developers"
+    ],
+    "benefits": ["Health Insurance", "Paid Leave"],
+    "applyLink": "https://qualityfirst.com/jobs/8",
+    "remoteOption": "On-site",
+    "industry": "IT"
+  },
+  {
+    "id": 9,
+    "title": "Cloud Architect",
+    "company": "SkyNet",
+    "location": "Bangalore",
+    "expiryDate": "2026-02-28",
+    "jobType": "Full-time",
+    "experienceRequired": "5-8 years",
+    "salaryRange": "15-25 LPA",
+    "skills": ["AWS", "Azure", "Terraform"],
+    "postedDate": "2025-07-25",
+    "description": "Design cloud solutions for enterprise clients.",
+    "responsibilities": [
+      "Architect scalable cloud systems",
+      "Ensure security and compliance",
+      "Guide development teams"
+    ],
+    "benefits": ["Work From Home", "Health Insurance", "Stock Options"],
+    "applyLink": "https://skynet.com/jobs/9",
+    "remoteOption": "Hybrid",
+    "industry": "IT"
+  },
+  {
+    "id": 10,
+    "title": "Machine Learning Engineer",
+    "company": "AI Solutions",
+    "location": "Hyderabad",
+    "expiryDate": "2026-03-15",
+    "jobType": "Full-time",
+    "experienceRequired": "3-5 years",
+    "salaryRange": "10-18 LPA",
+    "skills": ["Python", "TensorFlow", "PyTorch"],
+    "postedDate": "2025-08-02",
+    "description": "Build and deploy ML models for various applications.",
+    "responsibilities": [
+      "Train and optimize models",
+      "Collaborate with data scientists",
+      "Deploy ML solutions in production"
+    ],
+    "benefits": ["Health Insurance", "Flexible Hours", "Paid Leave"],
+    "applyLink": "https://aisolutions.com/jobs/10",
+    "remoteOption": "Hybrid",
+    "industry": "AI/ML"
+  },
+  {
+  "id": 11,
+  "title": "Cybersecurity Analyst",
+  "company": "SecureTech",
+  "location": "Chennai",
+  "expiryDate": "2026-06-30",
+  "jobType": "Full-time",
+  "experienceRequired": "2-5 years",
+  "salaryRange": "8-12 LPA",
+  "skills": ["Network Security", "Penetration Testing", "Firewalls"],
+  "postedDate": "2025-08-20",
+  "description": "Monitor and protect the organization's IT infrastructure from security threats.",
+  "responsibilities": [
+    "Perform regular security audits",
+    "Respond to security incidents",
+    "Develop and enforce security policies"
+  ],
+  "benefits": ["Health Insurance", "Work From Home", "Training Programs"],
+  "applyLink": "https://securetech.com/jobs/11",
+  "remoteOption": "Hybrid",
+  "industry": "IT Security"
+}
+
+]
